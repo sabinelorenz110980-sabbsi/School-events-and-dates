@@ -1,0 +1,54 @@
+# School events and trips.
+# Every entry below is a PLACEHOLDER example. Replace them with real dates
+# from school letters, emails and the term calendar.
+#
+# Fields
+#   date              (required) YYYY-MM-DD, first day of the event or trip
+#   end_date          (optional) YYYY-MM-DD, last day for multi-day events
+#   time              (optional) HH:MM start time; omit for all-day items
+#   title             (required) short name
+#   type              (required) "event" or "trip"
+#   cost              (optional) amount in GBP, 0 if free
+#   kit               (optional) list of things to bring or wear
+#   consent_deadline  (optional) YYYY-MM-DD, consent form / payment due
+#   reminder_date     (optional) YYYY-MM-DD, when to be reminded
+#   folder            (optional) path to this item's folder in the repo
+#   notes             (optional) anything else
+
+events:
+  - date: 2027-01-14
+    title: Example parents' evening
+    type: event
+    time: "16:00"
+    cost: 0
+    reminder_date: 2027-01-07
+    folder: years/2026-27/term-2-spring/events
+    notes: Placeholder. Book a slot when the booking link arrives.
+
+  - date: 2027-02-05
+    title: Example museum day trip
+    type: trip
+    time: "08:30"
+    cost: 15.00
+    kit:
+      - Packed lunch
+      - Waterproof coat
+      - School uniform
+    consent_deadline: 2027-01-22
+    reminder_date: 2027-01-15
+    folder: years/2026-27/term-2-spring/trips/2027-02-05-example-museum-trip
+    notes: Placeholder. Pay via the school payment system.
+
+  - date: 2027-05-18
+    end_date: 2027-05-20
+    title: Example residential trip
+    type: trip
+    cost: 180.00
+    kit:
+      - Sleeping bag
+      - Walking boots
+      - Torch
+    consent_deadline: 2027-03-12
+    reminder_date: 2027-03-01
+    folder: years/2026-27/term-3-summer/trips/2027-05-18-example-residential
+    notes: Placeholder. Deposit and medical form usually due with consent.
